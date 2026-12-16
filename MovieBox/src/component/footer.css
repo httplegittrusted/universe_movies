@@ -1,0 +1,108 @@
+.footer {
+  background: #0a1931;
+  color: #fff;
+  padding: 40px 20px 20px;
+  margin-top: 50px;
+  border-top: 2px solid #1e90ff;
+}
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+}
+.footer-brand span {
+    color: #1e90ff; 
+}
+.footer-brand h2 {
+    font-size: 24px; 
+    margin-bottom: 10px; 
+    cursor: pointer;
+}
+.footer-brand p {
+    color: #aaa; 
+    font-size: 14px; 
+}
+.footer-links ul {
+    list-style: none; 
+    padding: 0; 
+}
+.footer-links ul li a {
+    color: #ccc; 
+    text-decoration: none; 
+    line-height: 1.8; 
+}
+.footer-links ul li a:hover {
+    color: #1e90ff;
+}
+.footer-social h3, .footer-links h3 {
+  border-bottom: 2px solid #1e90ff;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #333;
+  margin-top: 3px;
+  padding-top: 15px;
+  color: #888;
+  font-size: 14px;
+}
+.booking-style-footer {
+  background: #0a1931;
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 4px;
+}
+.company-line {
+  text-align: center;
+  border-top: 1px solid #333;
+  margin-top: 4px;
+  padding-top: 15px;
+  color: #888;
+  font-size: 14px;
+}
+.family-brands {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.brand {
+    font-weight: bold; 
+    font-size: 16px; 
+}
+.universemovies {
+    color: #0083CA; 
+}
+.universemovies span { 
+    color: #6a2c9a; 
+}
+.universeseries {
+    color: #003B9A; 
+}
+.universeseries span {
+    color: #6a2c9a; 
+}
+.kayamovies .k {
+    background: #c9b8a8; 
+    color: white; 
+    padding: 2px 5px; 
+}
+.kayamovies .m { 
+    background: #ff8c00; 
+    color: white; 
+    padding: 2px 5px; 
+}
+.universeplay { 
+    color: #00a9a0; 
+}
+.openshows .dot { 
+  display: inline-block; 
+  width: 16px; height: 16px; 
+  background: #e53935; 
+  border-radius: 50%; 
+}
