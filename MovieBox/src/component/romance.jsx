@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react"
+import MovieCard from "./moviecards";
 import "./movie.css"
 
 const API_KEY = "85fb8aa";
@@ -73,12 +74,7 @@ function Romance() {
         <h2>💖 Romance Movies</h2>
         <div className="romance-grid">
             {movies.map(m => (
-            <div key={m.imdbID} className="movie-card">
-                <img src={m.Poster !== "N/A" ? m.Poster : "/placeholder.png"} alt={m.Title} />
-                <h4>{m.Title}</h4>
-                <p>Year: {m.Year}</p>
-                <p>IMDb: ⭐ {m.imdbRating}</p>
-            </div>
+                <MovieCard key={m.imdbID} movie={m} />
             ))}
         </div>
         {movies.length === 0 && <p>No romance movies found.</p>}
